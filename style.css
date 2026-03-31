@@ -1,0 +1,178 @@
+*{
+    font-family: 'Arial', sans-serif;
+}
+
+#nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #0906a8;
+    display: flex;
+    align-items: center;
+}
+
+#nav h2{
+    color: #ffffff;
+    margin-left: 20px;
+}
+
+#nav input {
+    margin-left: auto;
+    margin-right: 20px;
+    border: none;
+    border-radius: 20px;
+    width: 200px;
+    padding: 5px 10px;
+    height: auto;
+}
+
+#nav ul {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    align-items: center;
+    margin: 10px auto;
+    padding: 0;
+    list-style: none;
+}
+
+#nav li {
+    display: inline-block;
+    margin-right: 20px;
+}
+
+#nav li a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+#nav li a:hover {
+    color: #007BFF;
+}
+
+@media (max-width: 768px) {
+    #nav {
+        flex-wrap: wrap;
+    }
+    #nav ul {
+        position: static;
+        transform: none;
+        width: 100%;
+        text-align: center;
+        margin: 0;
+        padding: 5px 0;
+    }
+    #nav input {
+        margin-left: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    #nav {
+        flex-wrap: wrap;
+    }
+    #nav h2 {
+        flex: 1;
+    }
+    #nav input {
+        order: 1;
+        margin-right: 20px;
+    }
+    #nav ul {
+        order: 2;
+        width: 100%;
+        margin: 5px 0;
+        padding: 0;
+    }
+}
+
+body{
+    padding-top: 60px;
+    padding-bottom: 40px;
+}
+
+
+#header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    gap: 40px;
+}
+
+#header h1 {
+    font-size: 56px;
+    color: #0906a8;
+    margin: 0;
+}
+
+#header q{
+   max-width: 100%;
+   display:block;
+    margin: 0;
+}
+
+#header div{
+    flex: 1;
+}
+
+#header img {
+    width: 400px;
+    margin-left: left;
+}
+
+.form{
+    text-align: center;
+}
+
+.form input {
+    width: 300px;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+#btn {
+    padding: 10px 20px;
+    background-color: #011ede;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.form h1{
+    text-transform: uppercase;
+    color: #0906a8;
+}
+
+hr{
+    margin-left: auto;
+    width: 100%;
+    border: 1px solid #ccc;
+}
+
+footer {
+    background-color: #0906a8;
+    color: #ffffff;
+    text-align: center;
+    padding: 10px;
+    font-size: 12px;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-around;
+}
+
+.footer-content a{
+    color: #ffffff;
+    text-decoration: none;
+    
+}
